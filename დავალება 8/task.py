@@ -10,7 +10,7 @@ print(squares)
 fruits = {}
 
 while True:
-    fruit = input("Enter your favorite fruit: ").strip().lower()
+    fruit = input("Enter fruit name : ").strip().lower()
     if fruit == "stop":
         break
     if fruit in fruits:
